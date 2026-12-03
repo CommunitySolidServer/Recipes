@@ -4,7 +4,7 @@
     "start:dev": "npx @solid/community-server -c config-mashlib-dev.json"
   },
   "dependencies": {
-    "@solid/community-server": "^7.3.0",
-    "mashlib": "^3.0.0"
+    "@solid/community-server": "^7.3.1",
+    "mashlib": "^3.1.2"
   }
 }
